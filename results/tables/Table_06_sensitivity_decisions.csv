@@ -1,0 +1,4 @@
+Dimension,Sensitivity established?,Supporting evidence
+Network topology,Yes,Clustering met all three criteria; Assortativity failed the excess-change criterion.
+Community structure,Not established,"Endpoint jaccard, excess modularity and algorithm ordering criteria were not met."
+Linguistic relevance,Not established,Only 1/5 subsamples met the required genre NMI change criterion.

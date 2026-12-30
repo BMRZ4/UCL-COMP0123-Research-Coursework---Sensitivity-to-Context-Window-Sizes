@@ -1,0 +1,6 @@
+genre,documents,sentences,cleaned_words,alphabetic_positions
+news,44,4604,81230,83562
+learned,80,7599,151950,157011
+fiction,29,4237,55227,57085
+government,30,2815,58754,59901
+Total,183,19255,347161,357559

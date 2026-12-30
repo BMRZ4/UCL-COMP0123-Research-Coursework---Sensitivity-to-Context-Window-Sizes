@@ -1,0 +1,3 @@
+dimension,metric,observed_change,excess_change,density_matched_change,subsample_consistency,status
+Topology,clustering,0.29827908198235836,0.0562783793264333,0.15335798082594532,1.0,Yes
+Topology,assortativity,-0.07349021436810131,0.04651196394520116,-0.10958462071633175,1.0,Not established

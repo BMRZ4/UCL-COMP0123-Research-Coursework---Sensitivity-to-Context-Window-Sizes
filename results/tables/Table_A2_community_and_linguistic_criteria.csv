@@ -1,0 +1,7 @@
+Criterion,Observed,Required,Met?
+Endpoint community Jaccard,0.0761,< 0.0406,No
+Excess modularity change,0.0326,≥ 0.05,No
+Subsample Jaccard consistency,5/5,≥ 3/5,Yes
+Minimum reordered-partition Jaccard,0.2637,≥ 0.99,No
+Excess genre NMI change,0.1822,≥ 0.05,Yes
+Genre NMI subsample consistency,1/5,≥ 3/5,No

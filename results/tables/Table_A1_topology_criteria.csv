@@ -1,0 +1,3 @@
+Metric,Observed change,Excess change,Fixed-density change,Consistent subsamples,Decision
+Clustering,0.29827908198235836,0.0562783793264333,0.15335798082594532,5/5,Yes
+Assortativity,-0.07349021436810131,0.04651196394520116,-0.10958462071633175,5/5,Not established

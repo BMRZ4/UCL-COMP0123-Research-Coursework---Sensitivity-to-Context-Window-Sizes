@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "mode": "full",
+    "seed": 42,
+    "vocabulary_size": 2000,
+    "threshold": 2,
+    "windows": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20
+    ],
+    "supplementary_threshold": 1,
+    "robustness_windows": [
+      1,
+      5,
+      20
+    ],
+    "genres": [
+      "news",
+      "learned",
+      "fiction",
+      "government"
+    ],
+    "null_repetitions_per_model": 20,
+    "shuffled_repetitions": 5,
+    "subsample_repetitions": 5,
+    "document_retention": 0.8,
+    "path_sources": 500,
+    "swaps_per_edge": 5,
+    "minimum_change": 0.05,
+    "consistency": 0.6,
+    "Jaccard_cutoff": 0.8,
+    "order_stability": 0.99,
+    "density_guideline": 0.05
+  },
+  "python": "3.13.18",
+  "packages": {
+    "nltk": "3.10.4",
+    "networkx": "3.7",
+    "igraph": "1.0.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "scipy": "1.16.3"
+  }
+}

@@ -1,0 +1,10 @@
+quantity,value
+Observed endpoint Jaccard,0.07607566640677817
+Minimum degree-preserving endpoint Jaccard,0.0406200460739526
+Raw modularity change,-0.3457439533048973
+Excess modularity change,0.03262024046491305
+Subsample Jaccard consistency,1.0
+Minimum reordered-partition Jaccard,0.2636648463941379
+Raw genre NMI change,0.09565682987993908
+Excess genre NMI change,0.1821667309243339
+Genre NMI subsample consistency,0.2
